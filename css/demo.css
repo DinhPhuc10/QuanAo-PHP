@@ -1,0 +1,36 @@
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Ensure the dropdown appears below the link */
+.nav-item.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px; /* Adjust as needed */
+    padding: 0; /* Remove extra padding */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+    border-radius: 5px; /* Optional: rounded corners */
+    background: #333; /* Adjust as needed */
+}
+
+/* Style the dropdown items without changing the background */
+.dropdown-item {
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* No background change on hover */
+.dropdown-item:hover {
+    background-color: transparent; /* Keeps background transparent */
+    color: #333; /* Keeps text color same as default */
+    transform: scale(1.05);  /* Slightly scale the item for a zoom effect */
+    box-shadow: 0px 2px 8px rgba(0, 123, 255, 0.3);
+}
